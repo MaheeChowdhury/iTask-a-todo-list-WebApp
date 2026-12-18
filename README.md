@@ -1,16 +1,12 @@
-# React + Vite
+# iTask - A TodoList Manager webApp
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Introducing iTask, where you can easily set, handle and re-arrange or Edit/Delete easily in the most efficient way.This WebApp includes.
 
-Currently, two official plugins are available:
+-Easily adding or deleting tasks.
+-Putting a cross mark on a done or already done task.
+-Edit a task if mistakenly written wrong and write it correctly.
+-Using a special feature named "Show Finished" which will show you the tasks that you've already completed or put a cross mark after the work is done.
+-A Eye-Attracting and smooth User Interface (Based on tailwindCSS,and the edit and delete icon was designed with React)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project is completely made with tailwindCSS and React.js.Hope you'll find this webapp very much useful.
+Thank you.
